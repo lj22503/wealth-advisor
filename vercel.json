@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "buildCommand": "cd frontend-web && npm install && npm run build",
-  "outputDirectory": "frontend-web/dist",
+  "buildCommand": "npm install && npm run build",
+  "outputDirectory": "dist",
   "routes": [
     { "src": "/api/(.*)", "dest": "/api/$1" },
     { "src": "/.*", "dest": "/index.html" }
